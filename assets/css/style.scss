@@ -1,0 +1,74 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+:root {
+  --accent: #1f6feb;
+  --rule: rgba(128, 128, 128, 0.28);
+}
+
+.page-content {
+  padding: 2.5rem 0;
+}
+
+.post-content {
+  max-width: 46rem;
+  font-size: 1.03rem;
+  line-height: 1.72;
+}
+
+.post-title,
+.post-content h1 {
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+}
+
+.post-content h2 {
+  margin-top: 2.6rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--rule);
+  letter-spacing: -0.01em;
+}
+
+.post-content h3 {
+  margin-top: 1.9rem;
+  font-size: 1.16rem;
+}
+
+.post-content blockquote {
+  border-left: 3px solid var(--accent);
+  font-style: normal;
+  letter-spacing: normal;
+}
+
+.post-content table {
+  display: block;
+  overflow-x: auto;
+  width: 100%;
+  font-size: 0.92rem;
+}
+
+.post-content table th,
+.post-content table td {
+  padding: 0.5rem 0.75rem;
+}
+
+.post-content pre,
+.post-content code {
+  font-size: 0.9rem;
+}
+
+.post-content pre {
+  overflow-x: auto;
+}
+
+.post-content hr {
+  border: 0;
+  border-top: 1px solid var(--rule);
+  margin: 2.5rem 0;
+}
+
+.post-meta {
+  font-size: 0.9rem;
+}

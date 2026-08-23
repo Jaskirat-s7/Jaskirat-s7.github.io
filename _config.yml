@@ -1,0 +1,32 @@
+title: Jaskirat Singh
+tagline: Compilers, systems, and open source
+description: >-
+  Engineering notes and project write-ups. Google Summer of Code 2026
+  contributor with Open Science Labs, working on the Arx compiler stack.
+author: Jaskirat Singh
+email: jaskiratsingh7812@gmail.com
+baseurl: ""
+url: "https://jaskirat-s7.github.io"
+
+theme: minima
+minima:
+  skin: auto
+  social_links:
+    - platform: github
+      user_url: "https://github.com/Jaskirat-s7"
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+permalink: /blog/:title/
+show_excerpts: true
+
+header_pages:
+  - index.md
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
